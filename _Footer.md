@@ -1,0 +1,1 @@
+Noemi is a new decentralized platform  of the future where all your digital assets are taking care and valued and your in control after all its your money not ours.
